@@ -52,24 +52,25 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### 6.3 Sound Emitters
 ### 6.4 Ambient Sounds
 # 7. Gaps
-### Gap Types
-### One-Way Gap
-### Two-Way Gap
-### Single-Point Gaps
-### Gap Walls/Planes
-### Gap Floors
-### Trigger Arrays
-### Non-Gaps
-### Gap Scripts
-### Bonuses
+### 7.1 Gap Types
+### 7.2 One-Way Gap
+### 7.3 Two-Way Gap
+### 7.4 Single-Point Gaps
+### 7.5 Gap Walls & Planes
+### 7.6 Gap Floors & Rails
+### 7.7 Trigger Arrays
+### 7.8 Non-Gaps
+### 7.9 Gap Scripts
+### 7.10 Bonuses
+### 7.11 Gap Lists
 # 8. Goals
-### Setting Up Goals
-### Score Goals
-### SKATE Letters
-### COMBO Letters
-### Secret Tape
-### Collect Goals
-### Gap Goals
-### Goal Versions
+### 8.1 Setting Up Goals
+### 8.2 Score Goals
+### 8.3 SKATE Letters
+### 8.4 COMBO Letters
+### 8.5 Secret Tape
+### 8.6 Collect Goals
+### 8.7 Gap Goals
+### 8.8 Goal Versions
 # 9. Misc
-### Level Options
+### 9.1 Level Options

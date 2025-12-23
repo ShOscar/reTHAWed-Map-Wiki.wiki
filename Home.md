@@ -1,12 +1,12 @@
 Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom maps for reTHAWed? You've come to the right place.
 
 # 1. Getting Started
-### 1.1 Blender & NXTools
-### 1.2 Starting a Level
-### 1.3 Exporting a Level
-### 1.4 FAQ / Troubleshooting
+### [1.1 Blender & NXTools](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/1.1-%E2%80%90-Blender-&-NXTools)
+### [1.2 Starting a Level](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/1.2-%E2%80%90-Starting-a-Level)
+### [1.3 Exporting a Level](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/1.3-%E2%80%90-Exporting-a-Level)
+### [1.4 FAQ / Troubleshooting](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/1.4-%E2%80%90-FAQ-&-Troubleshooting)
 # 2. Visuals
-### 2.1 Materials
+### [2.1 Materials](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.1-%E2%80%90-Materials)
 ### 2.2 Animated Textures
 ### 2.3 Vertex Colors
 ### 2.4 Billboards

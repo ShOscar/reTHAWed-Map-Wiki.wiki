@@ -12,7 +12,7 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [2.4 Billboards](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.4-%E2%80%90-Billboards)
 ### [2.5 Skybox](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.5-%E2%80%90-Skybox)
 ### [2.6 Ambient Lighting](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.6-%E2%80%90-Ambient-Lighting)
-### [2.7 Time of Day]()
+### 2.7 Time of Day
 ### [2.8 Scene Lights](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.8-%E2%80%90-Scene-Lights)
 ### 2.9 Lightmapping (Cycles)
 # 3. Gameplay

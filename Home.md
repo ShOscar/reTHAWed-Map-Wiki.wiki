@@ -7,13 +7,13 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [1.4 FAQ / Troubleshooting](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/1.4-%E2%80%90-FAQ-&-Troubleshooting)
 # 2. Visuals
 ### [2.1 Materials](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.1-%E2%80%90-Materials)
-### 2.2 Animated Textures
-### 2.3 Vertex Colors
-### 2.4 Billboards
-### 2.5 Skybox
-### 2.6 Ambient Lighting
-### 2.7 Time of Day
-### 2.8 Scene Lights
+### [2.2 Animated Textures](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.2-%E2%80%90-Animated-Textures)
+### [2.3 Vertex Colors](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.3-%E2%80%90-Vertex-Colors)
+### [2.4 Billboards](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.4-%E2%80%90-Billboards)
+### [2.5 Skybox](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.5-%E2%80%90-Skybox)
+### [2.6 Ambient Lighting](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.6-%E2%80%90-Ambient-Lighting)
+### [2.7 Time of Day]()
+### [2.8 Scene Lights](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.8-%E2%80%90-Scene-Lights)
 ### 2.9 Lightmapping (Cycles)
 # 3. Gameplay
 ### 3.1 Level Geometry

@@ -16,36 +16,36 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [2.8 Scene Lights](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/2.8-%E2%80%90-Scene-Lights)
 ### 2.9 Lightmapping (Cycles)
 # 3. Gameplay
-### 3.1 Level Geometry
-### 3.2 Spawn Points
-### 3.3 Rails
-### 3.4 Natas Spins & Bonk Rails
-### 3.5 Ladders
-### 3.6 Verts & Loops
-### 3.7 Wallrides
-### 3.8 Bank Drops
-### 3.9 Skateable & Non-skateable Surfaces
+### [3.1 Level Geometry](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.1-%E2%80%90-Level-Geometry-&-Collision)
+### [3.2 Spawn Points](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.2-%E2%80%90-Spawn-Points)
+### [3.3 Rails](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.3-%E2%80%90-Rails)
+### [3.4 Natas Spins & Bonk Rails](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.4-%E2%80%90-Natas-Spins-&-Bonk-Rails)
+### [3.5 Ladders](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.5-%E2%80%90-Ladders)
+### [3.6 Verts & Loops](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.6-%E2%80%90-Verts-&-Loops)
+### [3.7 Wallrides](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.7-%E2%80%90-Wallrides)
+### [3.8 Bank Drops](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.8-%E2%80%90-Bank-Drops)
+### [3.9 Skateable & Non-skateable Surfaces](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/3.9-%E2%80%90-Skateable-&-Non%E2%80%90Skateable-Surfaces)
 # 4. Multiplayer
-### 4.1 Teams
-### 4.2 Graffiti
-### 4.3 King of the Hill / Pot o' Gold
-### 4.4 Capture the Flag
+### [4.1 Teams](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/4.1-%E2%80%90-Teams)
+### [4.2 Graffiti](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/4.2-%E2%80%90-Graffiti)
+### [4.3 King of the Hill / Pot o' Gold](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/4.3-%E2%80%90-King-of-the-Hill-&-Pot-o'-Gold)
+### [4.4 Capture the Flag](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/4.4-%E2%80%90-Capture-the-Flag)
 # 5. Scripts
-### 5.1 Startup & Setup Scripts
-### 5.2 Spawning vs Launching Scripts
-### 5.3 Assigning Scripts to Objects
-### 5.4 Out of Bounds
-### 5.5 Teleports
-### 5.6 Shattering Glass
-### 5.7 Bouncy Objects
-### 5.8 Particles
-### 5.9 Pedestrians
-### 5.10 Vehicles
-### 5.11 Custom Scripts
-### 5.12 On-Screen Text
-### 5.13 Boosters
-### 5.14 Move Objects
-### 5.15 Global Variables & Bools
+### [5.1 Startup & Setup Scripts](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.1-%E2%80%90-Startup-&-Setup-Scripts)
+### [5.2 Spawning vs Launching Scripts](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.2-%E2%80%90-Spawning-vs-Launching-Scripts)
+### [5.3 Assigning Scripts to Objects](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.3-%E2%80%90-Assigning-Scripts-to-Objects)
+### [5.4 Out of Bounds](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.4-%E2%80%90-Out-of-Bounds)
+### [5.5 Teleports](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.5-%E2%80%90-Teleports)
+### [5.6 Shattering Glass](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.6-%E2%80%90-Shattering-Glass)
+### [5.7 Bouncy Objects](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.7-%E2%80%90-Bouncy-Objects)
+### [5.8 Particles](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.8-%E2%80%90-Particles)
+### 5.9 Pedestrians (not supported yet)
+### [5.10 Vehicles](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.10-%E2%80%90-Vehicles)
+### [5.11 Custom Scripts](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.11-%E2%80%90-Custom-Scripts)
+### [5.12 On-Screen Text](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.12-%E2%80%90-On%E2%80%90Screen-Text)
+### [5.13 Boosters](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.13-%E2%80%90-Boosters)
+### [5.14 Move Objects](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.14-%E2%80%90-Move-&-Rotate-Objects)
+### [5.15 Global Variables & Bools](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.15-%E2%80%90-Global-Variable-and-Bools)
 # 6. Sounds
 ### 6.1 Loading Sounds
 ### 6.2 Terrain Sounds

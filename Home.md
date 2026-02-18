@@ -47,7 +47,7 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [5.14 Move Objects](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.14-%E2%80%90-Move-&-Rotate-Objects)
 ### [5.15 Global Variables & Bools](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/5.15-%E2%80%90-Global-Variable-and-Bools)
 # 6. Sounds
-### 6.1 Loading Sounds
+### [6.1 Loading Sounds](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/6.1-Loading-Sounds)
 ### 6.2 Terrain Sounds
 ### 6.3 Sound Emitters
 ### 6.4 Ambient Sounds

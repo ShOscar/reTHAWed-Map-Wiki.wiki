@@ -50,7 +50,7 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [6.1 Loading Sounds](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/6.1-Loading-Sounds)
 ### [6.2 Terrain Sounds](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/6.3-Sound-Emitters)
 ### [6.3 Sound Emitters](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/6.3-Sound-Emitters)
-### 6.4 Ambient Sounds
+### [6.4 Ambient Sounds](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/6.4-Ambient-Sounds)
 # 7. Gaps
 ### 7.1 Gap Types
 ### 7.2 One-Way Gap

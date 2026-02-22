@@ -52,8 +52,8 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [6.3 Sound Emitters](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/6.3-Sound-Emitters)
 ### [6.4 Ambient Sounds](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/6.4-Ambient-Sounds)
 # 7. Gaps
-### 7.1 Gap Types
-### 7.2 One-Way Gap
+### [7.1 Gap Types](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.1-Gap-Types)
+### [7.2 One-Way Gap](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.2-One%E2%80%90Way-Gap)
 ### 7.3 Two-Way Gap
 ### 7.4 Single-Point Gaps
 ### 7.5 Gap Walls & Planes

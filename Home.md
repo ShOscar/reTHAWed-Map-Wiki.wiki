@@ -56,7 +56,7 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [7.2 One-Way Gap](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.2-One%E2%80%90Way-Gap)
 ### [7.3 Two-Way Gap](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.3-Two%E2%80%90Way-Gap)
 ### [7.4 Single-Point Gaps](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.4-Single%E2%80%90Point-Gaps)
-### 7.5 Gap Walls vs. Gap Floors
+### [7.5 Gap Walls vs. Gap Floors](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.5-Gap-Walls-vs.-Gap-Floors)
 ### 7.6 Trigger Arrays
 ### 7.7 Non-Gaps
 ### 7.8 Gap Scripts

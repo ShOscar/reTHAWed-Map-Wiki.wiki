@@ -60,7 +60,7 @@ Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom m
 ### [7.6 Gap Walls vs. Gap Floors](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.6-Gap-Walls-vs.-Gap-Floors)
 ### [7.7 Trigger Arrays](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.7-Trigger-Types)
 ### [7.8 Gap Scripts](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.8-Gap-Scripts)
-### 7.9 Bonuses
+### [7.9 Bonuses](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/7.9-Bonuses)
 ### 7.10 Gap Lists
 # 8. Goals
 ### 8.1 Setting Up Goals

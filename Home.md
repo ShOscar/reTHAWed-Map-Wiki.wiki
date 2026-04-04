@@ -1,3 +1,5 @@
+# THIS PROJECT IS ON HOLD UNTIL FURTHER NOTICE.
+
 Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom maps for reTHAWed? You've come to the right place.
 
 # 1. Getting Started

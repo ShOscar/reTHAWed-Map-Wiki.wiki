@@ -1,4 +1,4 @@
-# THIS PROJECT IS ON HOLD UNTIL FURTHER NOTICE.
+# THIS PROJECT IS CANCELLED. BIGOTRY AND CHILDISH BEHAVIOR HAS NO PLACE IN THE THPS COMMUNITY
 
 Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom maps for reTHAWed? You've come to the right place.
 

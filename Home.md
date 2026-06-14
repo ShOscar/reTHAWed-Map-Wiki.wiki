@@ -1,4 +1,4 @@
-## Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom maps for reTHAWed? You've come to the right place.
+Welcome to the reTHAWed Mapping Wiki! Looking to figure out how to make custom maps for reTHAWed? You've come to the right place.
 
 # 1. Getting Started
 ### [1.1 Blender & NXTools](https://github.com/ShOscar/reTHAWed-Map-Wiki/wiki/1.1-%E2%80%90-Blender-&-NXTools)
